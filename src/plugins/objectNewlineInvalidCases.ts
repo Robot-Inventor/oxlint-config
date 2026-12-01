@@ -1,3 +1,5 @@
+import type { RuleTester } from "oxlint/plugins-dev";
+
 const invalidCases = [
     {
         name: "three longhand properties reach the argument threshold",
@@ -279,6 +281,6 @@ const invalidCases = [
             }
         ]
     }
-] as const;
+] as const satisfies RuleTester.InvalidTestCase[];
 
 export { invalidCases };

@@ -1,3 +1,5 @@
+import type { RuleTester } from "oxlint/plugins-dev";
+
 const invalidCases = [
     {
         name: "a same-line pair converges over fix passes, leaving alignment to oxfmt",
@@ -282,6 +284,6 @@ const invalidCases = [
             }
         ]
     }))
-] as const;
+] as const satisfies RuleTester.InvalidTestCase[];
 
 export { invalidCases };
