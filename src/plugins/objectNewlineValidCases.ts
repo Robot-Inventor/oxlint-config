@@ -1,3 +1,5 @@
+import type { RuleTester } from "oxlint/plugins-dev";
+
 const validCases = [
     {
         name: "empty objects do not require newlines in any context",
@@ -64,6 +66,6 @@ const validCases = [
         name: "braces in comments and strings are not objects",
         code: 'const text = "{a: 1,b: 2}"; /* {c: 3} */'
     }
-] as const;
+] as const satisfies RuleTester.ValidTestCase[];
 
 export { validCases };

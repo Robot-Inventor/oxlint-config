@@ -1,3 +1,5 @@
+import type { RuleTester } from "oxlint/plugins-dev";
+
 const validCases = [
     {
         name: "temporary variables sit directly above their guard clause",
@@ -223,6 +225,6 @@ const validCases = [
         name: "a multiline TypeScript namespace export may be followed directly by an export",
         code: 'export as namespace\nConfig;\nexport { b } from "b";'
     }
-] as const;
+] as const satisfies RuleTester.ValidTestCase[];
 
 export { validCases };

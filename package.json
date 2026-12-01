@@ -31,7 +31,7 @@
   },
   "scripts": {
     "build": "tsrs -p tsconfig.build.json",
-    "lint": "tsrs --noEmit && knip-bun && oxlint src",
+    "lint": "knip-bun && oxlint --type-check src",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "ci:version": "changeset version",
