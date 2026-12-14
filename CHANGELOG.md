@@ -1,5 +1,21 @@
 # @robot-inventor/oxlint-config
 
+## 2.2.2
+
+### Patch Changes
+
+- [#129](https://github.com/Robot-Inventor/oxlint-config/pull/129) [`f4a682a`](https://github.com/Robot-Inventor/oxlint-config/commit/f4a682a79d05f78ff44ebed4a3f2db0ad9685e45) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency eslint-plugin-import-x to ^4.20.1
+
+- [#128](https://github.com/Robot-Inventor/oxlint-config/pull/128) [`b581589`](https://github.com/Robot-Inventor/oxlint-config/commit/b581589f4becad1f3f7e7780714d5ec06e21d60a) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency eslint-import-resolver-typescript to ^4.4.6
+
+- [#117](https://github.com/Robot-Inventor/oxlint-config/pull/117) [`6237edc`](https://github.com/Robot-Inventor/oxlint-config/commit/6237edcab4b767d64a366401013d1c8ef942daa9) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency eslint to ^10.16.0
+
+- [#124](https://github.com/Robot-Inventor/oxlint-config/pull/124) [`fe3c261`](https://github.com/Robot-Inventor/oxlint-config/commit/fe3c2618e15a240f66e9ae1188031b486154c6ce) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update oxlint monorepo to ^1.97.0
+
+- [#115](https://github.com/Robot-Inventor/oxlint-config/pull/115) [`5087297`](https://github.com/Robot-Inventor/oxlint-config/commit/5087297a0fec9f51e12e93d1a0ac46bd81c78818) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency eslint-plugin-jsdoc to ^65.8.0
+
+- [#126](https://github.com/Robot-Inventor/oxlint-config/pull/126) [`bc16c65`](https://github.com/Robot-Inventor/oxlint-config/commit/bc16c65e3b1d04bf60ee3b65cf4aedab0f902d3f) Thanks [@renovate](https://github.com/apps/renovate)! - fix(deps): update dependency @next/eslint-plugin-next to ^16.5.1
+
 ## 2.2.1
 
 ### Patch Changes
